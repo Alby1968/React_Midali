@@ -9,6 +9,7 @@ import About from './pages/About.jsx'
 import Contatti from './pages/Contatti.jsx'
 import Cards from './pages/Cards.jsx'
 import Card from './pages/Card.jsx'
+import CardNoNavbar from './pages/CardNoNavbar.jsx'
 import CardsChildren from './pages/CardsChildren.jsx' 
 const router = createBrowserRouter([
   {
@@ -37,7 +38,7 @@ const router = createBrowserRouter([
     children: [
       { 
         path: ":cardID",
-        element: <Card /> }  
+        element: <CardNoNavbar /> }  
     ]
   },
  

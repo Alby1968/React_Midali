@@ -1,5 +1,5 @@
 // function Card(props) {
-function CardItem({title, imgUrl, isVisited, children}) {
+function CardItem({title, imgUrl, isVisited, description}) {
   
     return (
       <>
@@ -9,7 +9,7 @@ function CardItem({title, imgUrl, isVisited, children}) {
          
           <div className="flex flex-col p-4">
             <h2 className="text-2xl text-white font-bold">{title}</h2>
-            <p className="text-gray-500">{children}</p>
+            <p className="text-gray-500">{description}</p>
             <p className="text-white">
              
              {isVisited && <span>👍Visitata</span>}
